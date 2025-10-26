@@ -10,7 +10,7 @@ namespace Lab_02
   public enum ClientType
   {
     Разовый,
-    Постоянный,
+    Постоянный, // ...
     VIP
   }
 
